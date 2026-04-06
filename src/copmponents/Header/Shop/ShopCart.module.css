@@ -1,0 +1,192 @@
+.conainerblock1 {
+    background-image: linear-gradient(  black, red,  white);
+}
+
+.conainerblock2 {
+    background-image: linear-gradient(  black, green, white);
+}
+
+
+.container {
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.title {
+    margin: 0;               /* Убираем стандартные отступы браузера */
+    text-align: center;
+    color: black;
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+    margin: 6px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+
+.price {
+    color: grey;
+    font-size: 22px;
+}
+
+.button {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color: white;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+
+.image {
+    max-width: 180px;
+    max-height: 180px;
+    width: 180px;
+    height: auto;      /* Сохраняет пропорции */
+    display: block;    /* Убирает лишние отступы снизу */
+    margin: 0 auto; /* Центрируем изображение */
+
+}
+
+
+.button:hover {
+    opacity: 0.7;
+}
+
+.scrollContainer {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 16px;
+    padding: 16px;
+    scrollbar-width: thin; /* Тонкая полоса прокрутки */
+    -webkit-overflow-scrolling: touch; /* Плавный скролл на iOS */
+}
+
+/* Скрываем полосу прокрутки (опционально) */
+.scrollContainer::-webkit-scrollbar {
+    height: 8px;
+}
+
+.scrollContainer::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.scrollContainer::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.scrollContainer::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.titlet {
+    margin: 0;
+    font-size: 100px;
+    color: white;
+    text-align: center;      /* Дополнительная страховка для текста */
+}
+.conainerblock1 {
+    background-image: linear-gradient(  black, red,  white);
+}
+
+.conainerblock2 {
+    background-image: linear-gradient(  black, green, white);
+}
+
+
+.container {
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.title {
+    margin: 0;               /* Убираем стандартные отступы браузера */
+    text-align: center;
+    color: black;
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+    margin: 6px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+
+.price {
+    color: grey;
+    font-size: 22px;
+}
+
+.button {
+    border: none;
+    outline: 0;
+    padding: 12px;
+    color: white;
+    background-color: #000;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+}
+
+.image {
+    max-width: 180px;
+    max-height: 180px;
+    width: 180px;
+    height: auto;      /* Сохраняет пропорции */
+    display: block;    /* Убирает лишние отступы снизу */
+    margin: 0 auto; /* Центрируем изображение */
+
+}
+
+
+.button:hover {
+    opacity: 0.7;
+}
+
+.scrollContainer {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 16px;
+    padding: 16px;
+    scrollbar-width: thin; /* Тонкая полоса прокрутки */
+    -webkit-overflow-scrolling: touch; /* Плавный скролл на iOS */
+}
+
+/* Скрываем полосу прокрутки (опционально) */
+.scrollContainer::-webkit-scrollbar {
+    height: 8px;
+}
+
+.scrollContainer::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.scrollContainer::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.scrollContainer::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.titlet {
+    margin: 0;
+    font-size: 100px;
+    color: white;
+    text-align: center;      /* Дополнительная страховка для текста */
+}

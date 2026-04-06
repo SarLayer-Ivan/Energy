@@ -1,0 +1,37 @@
+:root {
+    --my-font: Comic Sans MS, Comic Sans, cursive;
+}
+
+body {
+    background-image: linear-gradient(to bottom, white, lightslategrey, gainsboro);
+    padding: 0;
+    margin: 0;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+h1 {
+    font-family: var(--my-font);
+}
+
+h2 {
+    font-family: var(--my-font);
+}
+
+h3 {
+    font-family: var(--my-font);
+}
+
+span {
+    font-family: var(--my-font);
+}
+
+button {
+    font-family: var(--my-font);
+}
+
+p {
+    font-family: var(--my-font);
+}
+

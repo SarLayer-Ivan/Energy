@@ -1,0 +1,306 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    animation: fadeIn 0.3s ease;
+}
+
+.modal {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    color: #333;
+}
+
+.productInfo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.productImage {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff4444;
+    margin-top: 5px;
+}
+
+.quantitySection {
+    margin-bottom: 20px;
+}
+
+.quantitySection label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.quantityControls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.quantityBtn {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #333;
+    background: transparent;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quantityBtn:hover {
+    background: #333;
+    color: white;
+}
+
+.quantityValue {
+    font-size: 24px;
+    font-weight: bold;
+    min-width: 50px;
+    text-align: center;
+}
+
+.totalPrice {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    color: #ff4444;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.cancelBtn, .addBtn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+}
+
+.cancelBtn {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.cancelBtn:hover {
+    background: #e0e0e0;
+}
+
+.addBtn {
+    background: #333;
+    color: white;
+}
+
+.addBtn:hover {
+    background: #555;
+    transform: scale(1.02);
+}
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    animation: fadeIn 0.3s ease;
+}
+
+.modal {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    color: #333;
+}
+
+.productInfo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.productImage {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff4444;
+    margin-top: 5px;
+}
+
+.quantitySection {
+    margin-bottom: 20px;
+}
+
+.quantitySection label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.quantityControls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.quantityBtn {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #333;
+    background: transparent;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quantityBtn:hover {
+    background: #333;
+    color: white;
+}
+
+.quantityValue {
+    font-size: 24px;
+    font-weight: bold;
+    min-width: 50px;
+    text-align: center;
+}
+
+.totalPrice {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    color: #ff4444;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.cancelBtn, .addBtn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+}
+
+.cancelBtn {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.cancelBtn:hover {
+    background: #e0e0e0;
+}
+
+.addBtn {
+    background: #333;
+    color: white;
+}
+
+.addBtn:hover {
+    background: #555;
+    transform: scale(1.02);
+}
